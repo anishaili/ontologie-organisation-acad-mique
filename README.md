@@ -1,5 +1,4 @@
 
-[README_ontologie_academique.md](https://github.com/user-attachments/files/36350233/README_ontologie_academique.md)
 # Ontologie pour l’organisation académique et l’aide à l’orientation universitaire et professionnelle
 
 ## Présentation
