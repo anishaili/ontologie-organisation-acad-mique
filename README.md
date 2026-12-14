@@ -11,7 +11,7 @@ L’objectif est de structurer les connaissances relatives aux formations et de 
 
 L’ontologie représente notamment :
 
-- les départements et les spécialités ;
+- Notre département et les spécialités ;
 - les semestres, unités d’enseignement (UE) et modules ;
 - les enseignants, responsables et étudiants ;
 - les projets et les soutenances ;
